@@ -1,0 +1,104 @@
+/* src/App.css */
+:root {
+  --primary: #3b82f6;
+  --bg-gradient: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --text-main: #102a43;
+  --text-muted: #627d98;
+  --border: rgba(16, 42, 67, 0.1);
+}
+
+body {
+  margin: 0;
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, sans-serif;
+  color: var(--text-main);
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Glassmorphism Card Style */
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Header/Search matching your mockup structure */
+.search-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-section label {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.search-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+.search-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+.search-btn:hover { background: #2563eb; }
+.search-btn:active { transform: scale(0.98); }
+
+/* Typography matching mock titles */
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 10px;
+  color: var(--text-main);
+}
+
+.temp-hero {
+  font-size: 4rem;
+  font-weight: 900;
+  color: var(--primary);
+  margin: 10px 0;
+}
+
+/* Status Badges for Insights */
+.badge {
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-danger { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+.status-warning { background: #fef3c7; color: #92400e; border: 1px solid #fde68a; }
+.status-success { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
